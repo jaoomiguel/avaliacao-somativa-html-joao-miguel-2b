@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SENAI NEWS</title>
+     <link rel="stylesheet" href="/styles/index.css">
+</head>
+<body>
+    <header>
+        <h1>SENAI NEWS</h1>
+        <p>Sua fonte n°1 de noticias relacionadas ao SENAI!</p>
+    </header>
+
+    <!-- Menu de abas -->
+     <aside> 
+    <nav>
+        <div class="tab active" onclick="openTab('#bem vindos')">BEM VINDOS</div>
+        <div class="tab" onclick="openTab('#ultimas noticias')">ULTIMAS NOTICIAS</div>
+        <div class="tab" onclick="openTab('#artigos')">ARTIGOS</div>
+    </nav>
+    </aside>
+
+
+    <!-- BEM VINDOS -->
+     <div id="bem vindos" class="content active">
+        <H2> Bem vindos ao SENAI NEWS</H2>
+        <h3> Aqui, você terá o melhor portal de noticias da sede SENAI em toda a região de SP. Procuramos trazer fontes confiaveis, dinâmica e muito conhecimento por aqui.</h3>
+     </div>
+
+    <!-- ULTIMAS NOTICIAS-->
+     <main>
+    <div id="ultimas noticias" class="content active">
+        <h2> Mais cursos no SENAI</h2>
+        <h3>FINALMENTE! Depois de muitos pedidos, o SENAI irá disponibilizar mais cursos na plataforma.</h3>
+        <ul> 
+          <li> Curso de ADM</li>
+          <li> Curso de Design Gráfico</li>
+          <li> Curso de Informática</li>
+          <li> Curso de Animação 3D</li>
+          <li> Curso de Prototipação de Robôs</li>
+        </ul>
+        <img src="/src/imagens/senai_alunos.png" alt="imagem de dois alunos do curso de prototipação de robôs"
+    </div>
+    
+    <section id="agenda da semana">
+            <h2>Agenda da Semana</h2>
+            <table border="1">
+                <tr>
+                    <th>Dia</th>
+                    <th>Evento</th>
+                    <th> Local</th>
+                </tr>
+                <tr>
+                    <td>15/10/2025</td>
+                    <td>Dia do professor</td>
+                    <td>Feriado</td>
+                </tr>
+                <tr>
+                    <td>16/10/2025</td>
+                    <td>Palestra sobre Tecnologia e IA</td>
+                    <td> Sala 03 - SENAI - Itu SP</td>
+                </tr>
+                <tr>
+                    <td>17/10/2025</td>
+                    <td>Feira de profissões</td>
+                    <td> SENAI - Itu SP</td>
+                </tr>
+                 <tr>
+                    <td>18/10/2025</td>
+                    <td>Viagem para empresa Amazon</td>
+                    <td> SENAI - Salto SP</td>
+                </tr>
+            </table>
+        </section>
+    
+    </main>
+
+    <!-- ARTIGOS -->
+    <div id="artigos" class="content">
+        <h2>Drift - Tradução</h2>
+
+        <h2>[INTRO]</h2>
+        
+    </div>
+
+    <!-- Letra 3 -->
+    <div id="bubble" class="content">
+        <h2>Bubble - Tradução</h2>
+        <h3>Bang, bang — take the shot</h3>
+        <p>Sem medo, sem pausa, só emoção</p>
+    </div>
+
+    <!-- Letra 4 -->
+    <div id="count on me" class="content">
+        <h2>Count On Me - Tradução</h2>
+        <h3>Bang, bang — take the shot</h3>
+        <p>Sem medo, sem pausa, só emoção</p>
+    </div>
+
+    <!-- Letra 5 -->
+    <div id="angel #48" class="content">
+        <h2>Angel #48 - Tradução</h2>
+        <h3>Bang, bang — take the shot</h3>
+        <p>Sem medo, sem pausa, só emoção</p>
+    </div>
+
+    <footer>
+        © 2025 SENAI News - Todos os direitos reservados.
+    </footer>
+
+    <script>
+        // Função simples pra alternar abas
+        function openTab(tabId) {
+            const tabs = document.querySelectorAll('.tab');
+            const contents = document.querySelectorAll('.content');
+
+            tabs.forEach(tab => tab.classList.remove('active'));
+            contents.forEach(content => content.classList.remove('active'));
+
+            document.getElementById(tabId).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
